@@ -15,16 +15,25 @@
       GREENDEN
     </h1>
     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
-      class="size-6 md:hidden">
+      class="size-6 md:hidden cursor-pointer" id="nav">
       <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
     </svg>
 
     <ul class="  hidden md:flex gap-4 text-gray-600 cursor-pointer">
-      <a class=" hover:underline hover:text-black" href="#">Home</a>
+      <a class=" hover:underline hover:text-black" href="index.html">Home</a>
       <a class=" hover:underline hover:text-black" href="Product.html" target="_parent">Products</a>
       <a class=" hover:underline hover:text-black" href="Contact.html">Contact us</a>
     </ul>
   </div>
+  <!-- Slide Navbar -->
+   <section style="width: 30%; height: 100vh; right: -70%;" class="bg-green-200 fixed top-0 z-20 transition-all duration-1000" id="slideNav">
+    <p class="p-4 text-right cursor-pointer" id="cancel" >X</p>
+    <ul class="  bg-green-200 flex-col items-center flex gap-10 text-gray-600 cursor-pointer p-10">
+      <a class=" hover:underline hover:text-black" href="#">Home</a>
+      <a class=" hover:underline hover:text-black" href="Product.html" target="_parent">Products</a>
+      <a class=" hover:underline hover:text-black" href="Contact.html">Contact us</a>
+    </ul>
+   </section>
   <!--Header Section-->
   <section class="bg-green-200 p-4 flex justify-center md:p-10">
     <div>
@@ -160,6 +169,7 @@
 
 
   </section>
+  <script src="index.js"></script>
 
 
 

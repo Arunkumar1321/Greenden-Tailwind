@@ -13,68 +13,77 @@
       GREENDEN
     </h1>
     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
-      class="size-6 md:hidden">
+      class="size-6 md:hidden cursor-pointer" id="nav">
       <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
     </svg>
 
-    <ul class=" hidden md:flex gap-4 text-gray-600 cursor-pointer">
+    <ul class="  hidden md:flex gap-4 text-gray-600 cursor-pointer">
       <a class=" hover:underline hover:text-black" href="index.html">Home</a>
-      <a class=" hover:underline hover:text-black" href="index.html" target="_parent">Products</a>
+      <a class=" hover:underline hover:text-black" href="Product.html" target="_parent">Products</a>
       <a class=" hover:underline hover:text-black" href="Contact.html">Contact us</a>
     </ul>
   </div>
+  <!-- Slide Navbar -->
+   <section style="width: 30%; height: 100vh; right: -50%;" class="bg-green-200 fixed top-0 z-20  transition-all duration-1000" id="slideNav">
+    <p class="p-4 text-right cursor-pointer" id="cancel" >X</p>
+    <ul class="  bg-green-200 flex-col items-center flex gap-10 text-gray-600 cursor-pointer p-10">
+      <a class=" hover:underline hover:text-black" href="index.html">Home</a>
+      <a class=" hover:underline hover:text-black" href="Product.html" target="_parent">Products</a>
+      <a class=" hover:underline hover:text-black" href="Contact.html">Contact us</a>
+    </ul>
+   </section>
   <!--Product Section-->
   <div class="text-center mt-4">
      <h1 class="font-bold text-4xl">Products</h1>
-    <input type="text" class="border w-100 rounded-xl my-4 p-2 focus:outline-none ">
+    <input type="text" class="border w-100 rounded-xl my-4 p-2 focus:outline-none " placeholder="Search for new products....." id="search">
     <br>
     <button class="bg-black text-white rounded-xl p-3 hover:text-red-700"> Search</button>
   </div>
   <section class="mt-10" >
    
 
-    <div class="m-5 grid grid-cols-2 gap-5 md:grid-cols-4 justify-around">
-        <div >
+    <div class="m-5 grid grid-cols-2 gap-5 md:grid-cols-4 justify-around" id="product__container">
+        <div class="plist">
             
-            <img src="./Images/Product_1.png" class=" rounded-2xl cursor-pointer transition-all shadow-2xl hover:-translate-y-3">
-            <p class="mt-4 mx-10" >Crafted leaf plant</p>
+            <img src="./Images/Product_1.png" class=" rounded-2xl cursor-pointer transition-all shadow-2xl hover:-translate-y-3" >
+            <h1 class="mt-4 mx-10">Crafted leaf plant</h1>
             <p class="mx-20">$56 </p>
         
         </div>
-        <div>
-            <img src="./Images/Product_2.png"class="rounded-2xl  cursor-pointer transition-all shadow-2xl  hover:-translate-y-3">
+        <div class="plist">
+            <img src="./Images/Product_2.png"class="rounded-2xl  cursor-pointer transition-all shadow-2xl  hover:-translate-y-3" >
             
-            <p class="mt-4 mx-10">Big bay leaf plant</p>
+            <h1 class="mt-4 mx-10" >Big bay leaf plant</h1>
             <p class="mx-20">$24</p>
         </div>
-        <div>
-            <img src="./Images/Product_3.png"class=" rounded-2xl  cursor-pointer transition-all shadow-2xl hover:-translate-y-3">
-            <p class="mt-4 mx-10">Bettel leaf plant</p>
+        <div class="plist">
+            <img src="./Images/Product_3.png"class=" rounded-2xl  cursor-pointer transition-all shadow-2xl hover:-translate-y-3" >
+            <h1 class="mt-4 mx-10">Bettel leaf plant</h1>
             <p class="mx-20">$60</p>
         </div>
-        <div>
-            <img src="./Images/Product_4.png"class="rounded-2xl cursor-pointer transition-all shadow-2xl hover:-translate-y-3">
-            <p class="mt-4 mx-10">Piscum leaf plant</p>
+        <div class="plist">
+            <img src="./Images/Product_4.png"class="rounded-2xl cursor-pointer transition-all shadow-2xl hover:-translate-y-3" >
+            <h1 class="mt-4 mx-10" >Piscum leaf plant</h1>
             <p class="mx-20">$78</p>
         </div>
-        <div>
-            <img src="./Images/Product_5.png"class="rounded-2xl cursor-pointer transition-all shadow-2xl hover:-translate-y-3">
-            <p class="mt-4 mx-10">Thulasi leaf plant</p>
+        <div class="plist">
+            <img src="./Images/Product_5.png"class="rounded-2xl cursor-pointer transition-all shadow-2xl hover:-translate-y-3" >
+            <h1 class="mt-4 mx-10">Thulasi leaf plant</h1>
             <p class="mx-20">$25</p>
         </div>
-        <div>
-            <img src="./Images/Product_6.png"class="rounded-2xl cursor-pointer transition-all shadow-2xl hover:-translate-y-3">
-            <p class="mt-4 mx-10">Spine leaf plant</p>
+        <div class="plist">
+            <img src="./Images/Product_6.png"class="rounded-2xl cursor-pointer transition-all shadow-2xl hover:-translate-y-3" >
+            <h1 class="mt-4 mx-10">Spine leaf plant</h1>
             <p class="mx-20">$110</p>
         </div>
-        <div>
-            <img src="./Images/Product_7.png"class="rounded-2xl cursor-pointer transition-all shadow-2xl hover:-translate-y-3">
-            <p class="mt-4 mx-10">Artifical leaf plant</p>
+        <div class="plist">
+            <img src="./Images/Product_7.png"class="rounded-2xl cursor-pointer transition-all shadow-2xl hover:-translate-y-3" >
+            <h1 class="mt-4 mx-10">Artifical leaf plant</h1>
             <p class="mx-20">$89</p>
         </div>
-        <div>
+        <div class="plist">
             <img src="./Images/Product_8.png"class="rounded-2xl cursor-pointer transition-all shadow-2xl hover:-translate-y-3">
-            <p class="mt-4 mx-10">Palm leaf plant</p>
+            <h1 class="mt-4 mx-10" >Palm leaf plant</h1>
             <p class="mx-20">$37</p>
         </div>
       
@@ -91,7 +100,7 @@
 
 
   </section>
-
+<script src="product.js"></script>
     
 </body>
 </html>
